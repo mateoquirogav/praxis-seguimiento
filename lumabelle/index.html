@@ -113,7 +113,7 @@ h1{font-size:1.72rem;font-weight:600;letter-spacing:-.7px;line-height:1.25;text-
 
   <div class="pie">
     <div>Arrancamos el<b id="ini"></b></div>
-    <div style="text-align:right">Entrega estimada<b>15 de diciembre</b></div>
+    <div style="text-align:right">Entrega estimada<b>11 de diciembre</b></div>
   </div>
 
   <p class="nota">Esta página se actualiza sola todos los días.<br>
@@ -122,8 +122,8 @@ h1{font-size:1.72rem;font-weight:600;letter-spacing:-.7px;line-height:1.25;text-
 
 <script>
 (function(){
-  var INICIO = "2026-12-02", TOTAL = 10, HAB = true;
-  var ENTREGA = "15 de diciembre";
+  var INICIO = "2026-11-30", TOTAL = 10, HAB = true;
+  var ENTREGA = "11 de diciembre";
   function esHabil(d){ var w = d.getDay(); return w !== 0 && w !== 6; }
   // dias del plazo que ya corrieron entre a y b (ambos incluidos); con HAB, sin sabados ni domingos
   function cuenta(a, b){ var c = 0, x = new Date(a.getTime()); while(x <= b){ if(!HAB || esHabil(x)) c++; x.setDate(x.getDate() + 1); } return c; }
